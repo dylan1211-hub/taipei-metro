@@ -35,8 +35,8 @@
     "count": 439
   },
   "Shape_TRTC": {
-    "lastModified": "Sun, 01 Nov 2026 14:52:48 GMT",
-    "fetchedAt": "2026-11-01T22:55:02.760Z",
+    "lastModified": "Wed, 02 Dec 2026 09:37:34 GMT",
+    "fetchedAt": "2026-12-02T15:41:02.402Z",
     "count": 5
   },
   "Station_NTMC": {
@@ -75,8 +75,8 @@
     "count": 47
   },
   "Shape_NTMC": {
-    "lastModified": "Sun, 01 Nov 2026 21:52:48 GMT",
-    "fetchedAt": "2026-11-01T22:57:02.345Z",
+    "lastModified": "Wed, 02 Dec 2026 08:37:32 GMT",
+    "fetchedAt": "2026-12-02T15:43:02.236Z",
     "count": 2
   },
   "ODFare_TRTC": {
@@ -85,8 +85,8 @@
     "count": 14884
   },
   "ODFare_NTMC": {
-    "lastModified": "Sun, 01 Nov 2026 17:52:50 GMT",
-    "fetchedAt": "2026-11-01T22:57:03.627Z",
+    "lastModified": "Wed, 02 Dec 2026 11:37:36 GMT",
+    "fetchedAt": "2026-12-02T15:43:03.565Z",
     "count": 196
   }
 }
